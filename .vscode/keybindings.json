@@ -1,0 +1,4 @@
+[
+    // 注释掉的是原有常用快捷键示例
+    // { "key": "ctrl+shift+t", "command": "workbench.action.tasks.runTask" },
+]

@@ -1,0 +1,84 @@
+# 本地配置
+.vscode/settings.local.json
+.claude/settings.local.json
+.claude/.mcp.json
+.claude/scheduled_tasks.lock
+
+# 技能锁定文件
+skills-lock.json
+
+# Python 运行产物
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+pip-log.txt
+pip-delete-this-directory.txt
+
+# ACEA Water 数据（大型CSV）
+aceawater_predict/acea-water-prediction/
+
+# 模型文件
+*.pth
+*.pt
+*.h5
+*.pkl
+*.joblib
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Node 运行产物
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.npm
+.yarn-integrity
+
+# C++ 编译产物
+*.o
+*.obj
+*.exe
+*.dll
+*.so
+*.dylib
+*.out
+*.bin
+
+# Java 编译产物
+*.class
+*.jar
+*.war
+target/
+
+# Go 编译产物
+*.exe
+*.test
+*.out
+
+# IDE
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# 日志
+*.log
+logs/
+
+# 临时文件
+*.tmp
+*.bak
+.cache/
+
+# Notebook 输出（不跟踪输出，只跟踪代码）
+*/.ipynb_checkpoints/

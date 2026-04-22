@@ -1,0 +1,9 @@
+{
+  "enabledMcpjsonServers": [
+    "MiniMax",
+    "context7",
+    "sequential-thinking",
+    "github",
+    "firecrawl"
+  ]
+}
